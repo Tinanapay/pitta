@@ -1,0 +1,41 @@
+.app {
+  height:500vh;
+  display: flex;
+  flex-direction: column;
+  background: #fabcd5;
+}
+
+.home-layout {
+  display: flex;
+  flex-direction: column;
+}
+
+.screen {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* bottom nav */
+.bottom-nav {
+  display: flex;
+  justify-content: space-around;
+  padding: 12px;
+  background: rgb(237, 206, 248);
+  border-top: 1px solid #eee;
+}
+
+.bottom-nav button {
+  font-size: 22px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  .home-layout {
+    flex-direction: row;
+  }
+}

@@ -1,0 +1,63 @@
+.calendar-panel {
+  width: 750px;
+  background: rgba(255, 255, 255, 0.08);
+  border-left: 1px solid rgba(255,255,255,0.2);
+  padding: 50px;
+  overflow-y: auto;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+  margin-top: 40px;
+}
+
+.day {
+  background: rgba(255,255,255,0.1);
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.day:hover {
+  background: rgba(255, 105, 180, 0.4);
+}
+
+.weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  margin-bottom: 10px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+}
+
+.day,
+.empty-day {
+  aspect-ratio: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+}
+
+.day {
+  background: rgba(255,255,255,0.1);
+  cursor: pointer;
+}
+
+.day:hover {
+  background: rgba(255,156,207,0.4);
+}
+
+.empty-day {
+  background: transparent;
+}
